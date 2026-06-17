@@ -7,6 +7,4 @@ Open to work
 
 
 **Contact**  
-- [X / Twitter](https://x.com/jerankda)  
-- [LinkedIn](https://www.linkedin.com/in/daniel-jeranko-1297b3293/)
 - jerankda@pm.me  
