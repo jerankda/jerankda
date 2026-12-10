@@ -1,6 +1,6 @@
 ### Hi, I'm Daniel
  
-Software Developer and co-founder of [RoloSim](https://rolosim.com), from the Stuttgart region.
+Software Developer and co-founder of [RoloSim](https://rolosim.com)
  
  
 **What I do**
