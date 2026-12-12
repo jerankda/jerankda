@@ -7,7 +7,7 @@ Background in enterprise application development at Volkswagen. Currently buildi
 ### Selected projects
 
 - **brekz** — Native desktop chat client for OpenRouter.
-- **lol-lint** — Rust-based project.
+- **lol-lint** — Static analysis and linting tool for LOLCODE, written in Rust.
 - **festify** — Turn festival lineups into Spotify playlists.
 - **the-price-is-flight** — A World of Warcraft flight path guessing game.
 
