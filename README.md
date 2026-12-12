@@ -1,16 +1,16 @@
-### Hi, I'm Daniel
- 
-Software Developer and co-founder of [RoloSim](https://rolosim.com)
- 
- 
-**What I do**
-- **RoloSim** – co-founded a travel eSIM provider. I take care of partnerships (25 so far), customer support and coordinating our technology partners.
-- **Volkswagen** – completed my IT apprenticeship (2023–2026), working on digitalization and process optimization projects with different departments, including Microsoft Power Apps.
-**Looking for:** roles in IT consulting, customer success or technical sales.
- 
-**Worked with:** Rust · TypeScript · Python · CI/CD · DevOps
- 
-**Languages:** German · English · Serbian
- 
-[LinkedIn](https://www.linkedin.com/in/daniel-jeranko-1297b3293/) · [jerankda@pm.me](mailto:jerankda@pm.me)
- 
+# Daniel Jeranko
+
+Software Engineer · Co-Founder at RoloSim
+
+Background in enterprise application development at Volkswagen. Currently building digital products and exploring new engineering opportunities in Berlin.
+
+### Selected projects
+
+- **brekz** — Native desktop chat client for OpenRouter.
+- **lol-lint** — Rust-based project.
+- **festify** — Turn festival lineups into Spotify playlists.
+- **the-price-is-flight** — A World of Warcraft flight path guessing game.
+
+### Links
+
+[Website](https://jerankda.dev) · [LinkedIn](https://linkedin.com/in/jerankda) · [Email](mailto:jerankda@pm.me)
